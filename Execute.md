@@ -8,6 +8,12 @@ Functions that can be called within script are:
 - `toCommand(<message>)`: Executes a message and sends it to the server. (Could technically be recursive, prepend with `server:` to force Kommands to skip it)
 - `toActionBar(<message>)`: Sends a message to the action bar. Formatting codes are allowed.
 
+### Example Chat Usage
+
+```
+execute = "toChat('§7' + expression + ' = ' + calc(expression))"
+```
+
 ## Variables
 
 Variables that you have access to:
